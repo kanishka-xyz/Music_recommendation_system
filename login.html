@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login</title>
+    <link rel="stylesheet" href="./login.css">
+</head>
+<body>
+    <header>
+        <h1>My Music</h1>
+        <div class="header-buttons">
+        <button id="logout-btn">Logout</button>
+        <a href="signup.html"><button id="signup">Signup</button></a>
+        </div>
+    </header>
+    <main>
+    
+        <form id="loginform" action="index.html">
+            <label for="email-id">Email-Id</label>
+            <input type="text" id="email-id" name="email-id" required>
+            <label for="password">Password:</label>
+            <input type="password" id="password" name="password" required>
+            <button type="submit">Login</button>
+
+        </form>
+    </main>
+    <footer>
+        &copy; 2025 Music Management System
+    </footer>
+    <script type="module" src="login.js"></script>
+</body>
+</html>
